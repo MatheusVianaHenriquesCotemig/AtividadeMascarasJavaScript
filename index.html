@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máscara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+        <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="modal">
+        <div>
+            <div id="btnFechar" onclick="fechar()">X</div>
+            <span>Formulário Enviado com Sucesso!</span>
+        </div>
+    </div>
+    <div id="formularioWrap">
+        <div>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome">
+            <label for="endereço">Endereço</label>
+            <input type="text" id="endereço">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" oninput=mascara_cep()>
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" oninput=mascara_cpf()>
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" oninput=mascara_tel()>
+            <label for="cnpj">CNPJ</label>
+            <input type="text" id="cnpj" oninput=mascara_cnpj()>
+            <label for="codigo">Código</label>
+            <input type="text" id="codigo" oninput=mascara_code()>
+            <input type="submit" id="submit" onclick=enviar()>
+        </div>
+    </div>
+</body>
+
+</html>
